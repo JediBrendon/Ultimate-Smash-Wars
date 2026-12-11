@@ -1,0 +1,266 @@
+{
+ "ackbar": {
+  "dmg": 1.055,
+  "lag": 0.945,
+  "speed": 1.017,
+  "weight": 1.021
+ },
+ "ahsoka": {
+  "dmg": 0.804,
+  "lag": 1.149,
+  "speed": 0.956,
+  "weight": 0.912
+ },
+ "anakin": {
+  "dmg": 1.128,
+  "lag": 0.893,
+  "speed": 1.022,
+  "weight": 1.038
+ },
+ "b1": {
+  "dmg": 1.283,
+  "lag": 0.841,
+  "speed": 1.038,
+  "weight": 1.083
+ },
+ "b2": {
+  "dmg": 0.901,
+  "lag": 1.069,
+  "speed": 0.985,
+  "weight": 0.967
+ },
+ "boba": {
+  "dmg": 0.6,
+  "lag": 1.32,
+  "speed": 0.9,
+  "weight": 0.85
+ },
+ "bossk": {
+  "dmg": 1.7,
+  "lag": 0.72,
+  "speed": 1.14,
+  "weight": 1.3
+ },
+ "cadbane": {
+  "dmg": 1.043,
+  "lag": 0.958,
+  "speed": 1.009,
+  "weight": 1.01
+ },
+ "chewbacca": {
+  "dmg": 1.166,
+  "lag": 0.887,
+  "speed": 1.028,
+  "weight": 1.055
+ },
+ "clone": {
+  "dmg": 1.071,
+  "lag": 0.947,
+  "speed": 1.006,
+  "weight": 1.029
+ },
+ "commando": {
+  "dmg": 0.797,
+  "lag": 1.149,
+  "speed": 0.966,
+  "weight": 0.935
+ },
+ "dooku": {
+  "dmg": 0.748,
+  "lag": 1.2,
+  "speed": 0.96,
+  "weight": 0.915
+ },
+ "droideka": {
+  "dmg": 1.451,
+  "lag": 0.77,
+  "speed": 1.061,
+  "weight": 1.123
+ },
+ "ezra": {
+  "dmg": 1.399,
+  "lag": 0.814,
+  "speed": 1.102,
+  "weight": 1.218
+ },
+ "fennec": {
+  "dmg": 1.138,
+  "lag": 0.904,
+  "speed": 1.019,
+  "weight": 1.044
+ },
+ "finn": {
+  "dmg": 1.365,
+  "lag": 0.821,
+  "speed": 1.103,
+  "weight": 1.213
+ },
+ "greedo": {
+  "dmg": 1.207,
+  "lag": 0.863,
+  "speed": 1.032,
+  "weight": 1.06
+ },
+ "grievous": {
+  "dmg": 1.003,
+  "lag": 0.985,
+  "speed": 0.999,
+  "weight": 1.005
+ },
+ "grogu": {
+  "dmg": 0.692,
+  "lag": 1.265,
+  "speed": 0.948,
+  "weight": 0.894
+ },
+ "han": {
+  "dmg": 1.061,
+  "lag": 0.946,
+  "speed": 1.012,
+  "weight": 1.021
+ },
+ "ig88": {
+  "dmg": 1.03,
+  "lag": 0.964,
+  "speed": 1.006,
+  "weight": 1.017
+ },
+ "jabba": {
+  "dmg": 1.7,
+  "lag": 0.72,
+  "speed": 1.14,
+  "weight": 1.3
+ },
+ "jango": {
+  "dmg": 0.676,
+  "lag": 1.218,
+  "speed": 0.919,
+  "weight": 0.885
+ },
+ "jarjar": {
+  "dmg": 0.863,
+  "lag": 1.091,
+  "speed": 0.979,
+  "weight": 0.957
+ },
+ "kylo": {
+  "dmg": 0.64,
+  "lag": 1.311,
+  "speed": 0.906,
+  "weight": 0.853
+ },
+ "lando": {
+  "dmg": 1.195,
+  "lag": 0.875,
+  "speed": 1.025,
+  "weight": 1.066
+ },
+ "leia": {
+  "dmg": 1.08,
+  "lag": 0.934,
+  "speed": 1.008,
+  "weight": 1.028
+ },
+ "luke": {
+  "dmg": 0.737,
+  "lag": 1.136,
+  "speed": 0.927,
+  "weight": 0.911
+ },
+ "mace": {
+  "dmg": 0.873,
+  "lag": 1.08,
+  "speed": 0.981,
+  "weight": 0.961
+ },
+ "mando": {
+  "dmg": 0.767,
+  "lag": 1.127,
+  "speed": 0.936,
+  "weight": 0.909
+ },
+ "maul": {
+  "dmg": 0.795,
+  "lag": 1.148,
+  "speed": 0.965,
+  "weight": 0.939
+ },
+ "obiwan": {
+  "dmg": 0.805,
+  "lag": 1.134,
+  "speed": 0.971,
+  "weight": 0.935
+ },
+ "padme": {
+  "dmg": 1.242,
+  "lag": 0.849,
+  "speed": 1.036,
+  "weight": 1.072
+ },
+ "palpatine": {
+  "dmg": 0.774,
+  "lag": 1.164,
+  "speed": 0.969,
+  "weight": 0.925
+ },
+ "phasma": {
+  "dmg": 1.126,
+  "lag": 0.911,
+  "speed": 1.018,
+  "weight": 1.045
+ },
+ "quigon": {
+  "dmg": 0.823,
+  "lag": 1.126,
+  "speed": 0.967,
+  "weight": 0.946
+ },
+ "r2d2": {
+  "dmg": 0.896,
+  "lag": 1.059,
+  "speed": 0.985,
+  "weight": 0.97
+ },
+ "revan": {
+  "dmg": 0.866,
+  "lag": 1.082,
+  "speed": 0.977,
+  "weight": 0.956
+ },
+ "rey": {
+  "dmg": 0.714,
+  "lag": 1.235,
+  "speed": 0.946,
+  "weight": 0.903
+ },
+ "thrawn": {
+  "dmg": 1.532,
+  "lag": 0.754,
+  "speed": 1.122,
+  "weight": 1.268
+ },
+ "vader": {
+  "dmg": 0.659,
+  "lag": 1.302,
+  "speed": 0.931,
+  "weight": 0.873
+ },
+ "ventress": {
+  "dmg": 1.383,
+  "lag": 0.82,
+  "speed": 1.108,
+  "weight": 1.222
+ },
+ "wicket": {
+  "dmg": 0.6,
+  "lag": 1.32,
+  "speed": 0.9,
+  "weight": 0.85
+ },
+ "yoda": {
+  "dmg": 0.672,
+  "lag": 1.282,
+  "speed": 0.943,
+  "weight": 0.889
+ }
+}

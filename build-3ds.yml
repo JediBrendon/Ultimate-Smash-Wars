@@ -1,0 +1,55 @@
+name: Build 3DS
+on:
+  workflow_dispatch:
+  push:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: devkitpro/devkitarm:latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find the newest project copy
+        shell: bash
+        run: |
+          best=""; bestid=""
+          echo "Copies of Makefile.3ds in this repo:"
+          for m in $(find . -name Makefile.3ds -not -path './.git/*'); do
+            d=$(dirname "$m"); id=$(cat "$d/BUILD_ID.txt" 2>/dev/null || echo 0)
+            echo "  $d  build=$id"
+            if [ -z "$best" ] || [[ "$id" > "$bestid" ]]; then best="$d"; bestid="$id"; fi
+          done
+          if [ -z "$best" ]; then echo "::error::NO Makefile.3ds FOUND"; exit 1; fi
+          echo "::notice::Building folder '$best' (build id $bestid)"
+          echo "PROJECT_DIR=$best" >> $GITHUB_ENV
+      - name: Install 3DS libraries (with retries)
+        shell: bash
+        run: |
+          if [ -d /opt/devkitpro/libctru ] && [ -d /opt/devkitpro/portlibs/3ds/include ] && command -v tex3ds >/dev/null; then
+            echo "3DS libraries already present"; exit 0
+          fi
+          for i in 1 2 3 4 5 6; do
+            echo "Attempt $i"
+            if dkp-pacman -Sy --noconfirm 3ds-dev; then exit 0; fi
+            sleep $((i * 30))
+          done
+          echo "::error::devkitPro package server kept refusing the download (403). Try again later."
+          exit 1
+      - name: Build usw.3dsx
+        shell: bash
+        run: |
+          cd "$PROJECT_DIR"
+          export DEVKITPRO=/opt/devkitpro
+          export DEVKITARM=/opt/devkitpro/devkitARM
+          set -o pipefail
+          if ! make -f Makefile.3ds -j1 2>&1 | tee build.log; then
+            grep -m 12 -E "error|Error|undefined reference|No such file" build.log | while IFS= read -r l; do echo "::error::${l}"; done
+            exit 1
+          fi
+      - name: Package
+        run: |
+          mkdir -p out/3ds/usw
+          cp "$PROJECT_DIR/usw.3dsx" out/3ds/usw/usw.3dsx
+      - uses: actions/upload-artifact@v4
+        with:
+          name: usw-3ds
+          path: out/
